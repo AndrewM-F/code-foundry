@@ -1450,7 +1450,9 @@ export function preCommit() {
   const js = (hasLanguage('typescript') || hasLanguage('javascript')) && hasRootJavascriptProject()
 
   if (js && (plan.formatAll || plan.formatFiles.length)) {
-    if (config.formatter) {
+    if (config.formatter === 'oxfmt' && !plan.formatAll) {
+      runToolOnFiles('oxfmt', ['--check', '--no-error-on-unmatched-pattern'], plan.formatFiles)
+    } else if (config.formatter) {
       runSelectedFormatter(
         plan.formatAll
           ? {}

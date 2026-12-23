@@ -121,7 +121,9 @@ for (const formatter of FORMATTERS) {
       calls,
       formatter === 'bun'
         ? /fmt\n--no-script\n--check\n--staged/
-        : new RegExp(`${formatter}\\n--check\\na.ts`)
+        : formatter === 'oxfmt'
+          ? /oxfmt\n--check\n--no-error-on-unmatched-pattern\na.ts/
+          : /prettier\n--check\na.ts/
     )
   })
 
