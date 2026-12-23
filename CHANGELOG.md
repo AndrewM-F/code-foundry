@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.54.9](https://github.com/AndrewM-F/code-foundry/compare/v1.54.8...v1.54.9) (2026-12-23)
+
+
+### Bug Fixes
+
+* **format:** accept ignored-only staged Oxfmt paths ([#856](https://github.com/AndrewM-F/code-foundry/issues/856)) ([9956695](https://github.com/AndrewM-F/code-foundry/commit/9956695a4fa03966940598a643424f9a0d8c51fc))
+
 ## [1.54.8](https://github.com/AndrewM-F/code-foundry/compare/v1.54.7...v1.54.8) (2026-11-24)
 
 
