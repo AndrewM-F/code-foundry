@@ -59,10 +59,9 @@ If there are uncommitted changes, preserve them and avoid overlapping edits unti
 
 ### Version control
 
-- Use GitButler (`but`) for every version-control write: branching, committing, pushing, pulling, and pull requests. Do not run `git checkout`, `git switch`, `git stash`, `git commit`, `git push`, `git pull`, or `git rebase`.
-- Work in the repository's main checkout. Run parallel work as separate GitButler branches and dependent work as stacked branches.
-- Do not create git worktrees (`git worktree add`, `but worktree new`, or an agent's worktree isolation) unless the maintainer explicitly asks for one.
-- Before the first `but push` or `but pr new` on a branch, check its upstream with `git rev-parse --abbrev-ref <branch>@{upstream}`. If it names the default branch (for example `origin/main`), run `git branch --unset-upstream <branch>` first, so the push creates `origin/<branch>` instead of targeting the default branch.
+- Use the version-control workflow appropriate to the environment. Keep GitButler (`but`) for an existing configured GitButler workspace and follow host-specific instructions. In an isolated cloud or ordinary Git checkout, standard Git and authorized forge interfaces are valid; GitButler installation is not a prerequisite.
+- Inspect the remote, target branch and existing changes; isolate your work from other people's changes. Commit only intended files and never push directly to the default branch.
+- Preserve normal hooks, validation, review, CI and approval checks.
 
 <!-- /code-foundry-managed: read-before-acting -->
 
