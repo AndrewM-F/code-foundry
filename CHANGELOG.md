@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.54.10](https://github.com/AndrewM-F/code-foundry/compare/v1.54.9...v1.54.10) (2026-12-26)
+
+
+### Documentation
+
+* **agents:** clarify environment version control workflow ([#858](https://github.com/AndrewM-F/code-foundry/issues/858)) ([7830fa0](https://github.com/AndrewM-F/code-foundry/commit/7830fa01a2a18265b09a226fd86673d10fab96cc))
+
 ## [1.54.9](https://github.com/AndrewM-F/code-foundry/compare/v1.54.8...v1.54.9) (2026-12-23)
 
 
